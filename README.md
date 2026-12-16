@@ -3,7 +3,7 @@
 **Course:** CS595: Applied Machine Learning
 **Author:** Wayne Cook (Group 22)  
 **Instructor:** Dr. Tao Han  
-**Local Link:** https://b8d3b5f8f8fc01e2c4.gradio.live/
+**Local Link:** https://47a4c53d3c3200eb52.gradio.live/
 ---
 
 ## 📌 Project Overview
